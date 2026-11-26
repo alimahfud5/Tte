@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Akses TTE</string>
+    <string name="nav_home">Beranda</string>
+    <string name="nav_portal">Portal TTE</string>
+    <string name="nav_guide">Panduan</string>
+    <string name="nav_downloads">Unduhan</string>
+    <string name="hero_badge">LAYANAN SERTIFIKASI ELEKTRONIK</string>
+    <string name="hero_title">Akses Cepat Portal TTE Polri</string>
+    <string name="hero_subtitle">Masuk, kelola tanda tangan elektronik, unggah, dan unduh dokumen PDF langsung dari perangkat seluler Anda.</string>
+    <string name="cta_open_login">Masuk ke Portal TTE</string>
+    <string name="cta_open_browser">Buka di Browser</string>
+    <string name="portal_url_login">https://tte.polri.go.id/masuk</string>
+    <string name="portal_url_root">https://tte.polri.go.id</string>
+    <string name="status_section_title">Status Koneksi Portal</string>
+    <string name="quick_access_title">Akses Cepat Layanan</string>
+    <string name="bookmarks_title">Pintasan Tersimpan</string>
+    <string name="disclaimer_title">Informasi Akses &amp; Keamanan</string>
+    <string name="disclaimer_body">Aplikasi ini merupakan peramban akses mobile khusus untuk membuka situs resmi https://tte.polri.go.id/masuk melalui koneksi terenkripsi HTTPS. Kredensial dan passphrase Anda dimasukkan langsung ke portal resmi dan tidak pernah disimpan oleh aplikasi.</string>
+</resources>

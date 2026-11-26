@@ -1,0 +1,6 @@
+{
+  "name": "Akses TTE",
+  "description": "Aplikasi pendamping mobile untuk mengakses layanan sertifikasi elektronik Polri (https://tte.polri.go.id/masuk) dengan portal web terintegrasi, unggah/unduh dokumen PDF, dan panduan penggunaan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
